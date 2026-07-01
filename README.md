@@ -10,7 +10,6 @@ Chương trình quản lý thư viện viết bằng C++, cho phép quản lý s
 | `cd.cpp` | File cài đặt (implementation) — chứa phần thân hàm chi tiết cho tất cả phương thức đã khai báo trong header. |
 | `ctc.cpp` | File chương trình chính (main) — giao diện dòng lệnh (CLI), gọi các hàm nghiệp vụ của `LibrarySystem`. |
 
-> **Lưu ý:** file header trong mã nguồn được `#include "Library.h"`, nhưng file thực tế tên là `khai_bao.h`. Khi biên dịch, cần đổi tên file thành `Library.h` (hoặc sửa lại dòng `#include` trong `cd.cpp` và `ctc.cpp` cho khớp tên file thực tế).
 
 ## Kiến trúc & Cấu trúc dữ liệu sử dụng
 
