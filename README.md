@@ -37,10 +37,6 @@ Chương trình quản lý thư viện viết bằng C++, cho phép quản lý s
 
 ## Biên dịch & Chạy
 
-```bash
-# Đổi tên header cho khớp với #include trong mã nguồn
-cp khai_bao.h Library.h
-
 # Biên dịch
 g++ -std=c++17 ctc.cpp cd.cpp -o quanlythuvien
 
