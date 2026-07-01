@@ -1,0 +1,11 @@
+.vs/
+x64/
+Project5/x64/
+*.obj
+*.ilk
+*.pdb
+*.exe
+*.idb
+*.tlog
+*.suo
+*.vsidx
